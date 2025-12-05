@@ -1,0 +1,10 @@
+# Ignora mediul virtual Python
+venv/
+.vscode/
+
+# Ignora fisierele de compilare/cache
+__pycache__/
+*.pyc
+
+# Ignora log-uri sau date mari
+*.log
